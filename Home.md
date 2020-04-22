@@ -1,1 +1,1 @@
-Welcome to the piscreen-server wiki!
+Welcome to the piscreen-server wiki! Op deze pagina kunt u meer informatie vinden m.b.t. het gebruik van de software. De installatie instructie kunt u vinden in de [README.md](https://github.com/Underlyingglitch/piscreen-server)
